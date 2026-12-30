@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="gu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101827">
+<title>LGNS Auto Burn</title>
+<style>
+:root{color-scheme:dark;--bg:#0b1220;--panel:#131e30;--line:#26364d;--muted:#9aabc1;--green:#42d392;--blue:#6aa9ff}
+*{box-sizing:border-box}body{margin:0;background:linear-gradient(160deg,#101d30,#080e19);font-family:system-ui,-apple-system,sans-serif;color:#f4f7fb}
+main{max-width:520px;margin:auto;padding:20px 16px 40px}.top{display:flex;justify-content:space-between;align-items:center;margin:10px 0 22px}
+.brand{font-size:13px;letter-spacing:1.4px;color:var(--muted)}.pill{border:1px solid #725c28;color:#ffd36a;background:#3a2d14;padding:6px 10px;border-radius:20px;font-size:12px}
+h1{font-size:27px;margin:5px 0}.sub{color:var(--muted);font-size:14px;line-height:1.5}
+.card{background:rgba(19,30,48,.95);border:1px solid var(--line);border-radius:18px;padding:18px;margin:14px 0;box-shadow:0 10px 30px #0002}
+.big{font-size:36px;font-weight:750;color:var(--green);margin:6px 0}.small{font-size:12px;color:var(--muted)}
+.row{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);font-size:14px}.row:last-child{border:0}.row span:first-child{color:var(--muted)}
+button{width:100%;border:0;border-radius:12px;padding:14px;font-weight:700;font-size:15px;background:#284c78;color:white;margin-top:10px}
+button.secondary{background:#202e43;border:1px solid var(--line)}button:disabled{opacity:.5}
+.notice{font-size:13px;line-height:1.55;color:#f4d48a;background:#352b18;border:1px solid #67532b;border-radius:12px;padding:12px}
+label{display:block;font-size:13px;color:var(--muted);margin:12px 0 6px}input{width:100%;padding:13px;border-radius:10px;background:#0c1626;border:1px solid var(--line);color:white;font-size:16px}
+.foot{color:var(--muted);font-size:12px;text-align:center;margin-top:22px}
+</style>
+</head>
+<body>
+<main>
+  <div class="top"><div class="brand">HELIX • POLYGON</div><div class="pill">DEMO PREVIEW</div></div>
+  <h1>LGNS AUTO BURN</h1>
+  <div class="sub">દર અઠવાડિયે 500 LGNS માટેનું મોબાઇલ ડેશબોર્ડ</div>
+  <section class="card">
+    <div class="small">નક્કી કરેલી Burn રકમ</div>
+    <div class="big">500 LGNS</div>
+    <div class="small">દર 7 દિવસે • Polygon (પસંદ કરેલું નેટવર્ક)</div>
+    <div class="row"><span>વોલેટ</span><strong>TokenPocket</strong></div>
+    <div class="row"><span>વોલેટ સરનામું</span><strong style="font-size:11px">0x88dC…1a74e</strong></div>
+    <div class="row"><span>Bot સ્થિતિ</span><strong style="color:#ffd36a">હજુ સક્રિય નથી</strong></div>
+    <button disabled>ઓટો બર્ન ચાલુ કરો (હજુ ઉપલબ્ધ નથી)</button>
+    <button class="secondary" disabled>વોલેટ કનેક્ટ કરો (હજુ ઉપલબ્ધ નથી)</button>
+  </section>
+  <section class="card">
+    <strong>Burn શેડ્યૂલ</strong>
+    <div class="row"><span>આવર્તન</span><strong>દર 7 દિવસે</strong></div>
+    <div class="row"><span>દરેક Burn</span><strong>500 LGNS</strong></div>
+    <div class="row"><span>આગામી Burn</span><strong>સેટ કરવાનું બાકી</strong></div>
+    <div class="row"><span>Burn History</span><strong>હજુ કોઈ રેકોર્ડ નથી</strong></div>
+  </section>
+  <section class="card">
+    <strong>વોલેટ સરનામું</strong>
+    <label for="wallet">Public address</label>
+    <input id="wallet" value="0x88dC59037d7EE48f1a8b7A63022686d56381a74e" readonly>
+  </section>
+  <div class="notice"><strong>સુરક્ષા સૂચના:</strong> આ માત્ર દેખાવ માટેનું પ્રોટોટાઇપ છે. તે વાસ્તવિક વોલેટ કનેક્ટ કરતું નથી, ટ્રાન્ઝેક્શન મોકલતું નથી અને LGNS Burn કરતું નથી. Seed Phrase અથવા Private Key ક્યારેય અહીં દાખલ કરશો નહીં.</div>
+  <div class="foot">આગળનું પગલું: સત્તાવાર HELIX Burn કોન્ટ્રાક્ટ, નેટવર્ક અને ઓટોમેશનની સુરક્ષા ચકાસ્યા પછી જ લાઇવ સુવિધાઓ જોડવી.</div>
+</main>
+</body>
+</html>
